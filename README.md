@@ -1,5 +1,7 @@
 # Fibonacci128 Touch Demo
 
+> **This firmware has moved.** New work on the One Inch Fibonacci128 and Fibonacci128 HDR 86mm firmware happens in [fibonacci64-touch-demo](https://github.com/jasoncoon/fibonacci64-touch-demo), which supports both the Fibonacci64 and Fibonacci128 boards. This repository stays here for its [releases](https://github.com/jasoncoon/fibonacci128-touch-demo/releases) and for the versions that haven't moved: Fibonacci128 Pico (`main` branch) and One Inch Fibonacci128 with the LiPo BFF (`f128-one-inch-qt-py-lipo-bff` branch).
+
 Arduino firmware for One Inch Fibonacci128 with touch pads
 
 More info: [One Inch Fibonacci128](https://www.evilgeniuslabs.org/one-inch-fibonacci128)
